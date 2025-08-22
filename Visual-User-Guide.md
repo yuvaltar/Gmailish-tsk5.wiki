@@ -124,5 +124,4 @@ Draft and send new emails with ease.
 
 ---
 
-> Follow each step above with its corresponding screenshot for a complete, easy-to-understand guide.  
-> Replace instructions in parentheses with your screenshots where needed!
+
