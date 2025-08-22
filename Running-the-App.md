@@ -3,6 +3,10 @@ To get Gmailish up and running on your development environment:
 
 1. **Prerequisites**: Ensure you have Android Studio (version 4.0+), Node.js (for the backend), and MongoDB installed. The app targets Android API level 26+ for optimal features like modern date handling.
 
+Important: SDK/Path Must Match Your Local Setup
+
+- Ensure the Android SDK path in your project matches your local machine’s SDK location.
+
 2. **Backend Setup**:
    - Start MongoDB locally (e.g., `mongod` command).
    - Navigate to the backend directory (assuming it's part of the project or a companion repo).
