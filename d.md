@@ -1,2 +1,0 @@
-- [User Guide – Step-by-Step Gmailish Instructions](#user-guide-step-by-step-gmailish-instructions)
-- [Setup Guide – Running Gmailish Locally or via Docker](#setup-guide-running-gmailish-locally-or-via-docker)
