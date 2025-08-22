@@ -69,14 +69,6 @@ Key code highlights include robust timestamp parsing (handling ISO, epoch, and J
 3. **Offline Mode**: Actions like sending or labeling create local changes and queue "pending operations" in Room. A worker monitors connectivity and retries.
 4. **Sync Flow**: Upon reconnection, the worker processes queues (e.g., POST to `/api/mails` for sends) and resolves local IDs to server ones.
 
-This design ensures a smooth experience, even in low-connectivity scenarios, making it ideal for mobile users.
-
-## Development Insights 💡
-From the provided code and demo video:
-- The app integrates seamlessly with a local backend (emulator IP: 10.0.2.2:3000), using MongoDB for server-side storage as demonstrated in the video (e.g., reloading MongoDB to verify user creation, label additions, and email syncing).
-- Offline demos show composing/sending without Wi-Fi, with instant syncing on reconnection.
-- Edge cases like empty drafts, password validation, and label relations (via cross-reference tables) are handled gracefully.
-
 
 ## Running the App (locally) 🏃‍♂️
 To get Gmailish up and running on your development environment:
