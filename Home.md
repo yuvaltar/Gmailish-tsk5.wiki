@@ -71,6 +71,8 @@ Key code highlights include robust timestamp parsing (handling ISO, epoch, and J
 
 ## 📎 Related Wiki Pages
 
-- Running the App: https://github.com/yuvaltar/Gmailish-tsk5/wiki/Running-the-App
-- Visual User Guide: https://github.com/yuvaltar/Gmailish-tsk5/wiki/Visual-User-Guide
+
+Running the App: https://github.com/yuvaltar/Gmailish-tsk5/wiki/Running-the-App
+
+Visual User Guide: https://github.com/yuvaltar/Gmailish-tsk5/wiki/Visual-User-Guide
 
