@@ -69,7 +69,8 @@ Key code highlights include robust timestamp parsing (handling ISO, epoch, and J
 3. **Offline Mode**: Actions like sending or labeling create local changes and queue "pending operations" in Room. A worker monitors connectivity and retries.
 4. **Sync Flow**: Upon reconnection, the worker processes queues (e.g., POST to `/api/mails` for sends) and resolves local IDs to server ones.
 
+## 📎 Related Wiki Pages
 
-- [User Guide – Step-by-Step Gmailish Instructions](#user-guide-step-by-step-gmailish-instructions)
-- [Setup Guide – Running Gmailish Locally or via Docker](#setup-guide-running-gmailish-locally-or-via-docker)
+- Running the App: https://github.com/yuvaltar/Gmailish-tsk5/wiki/Running-the-App
+- Visual User Guide: https://github.com/yuvaltar/Gmailish-tsk5/wiki/Visual-User-Guide
 
