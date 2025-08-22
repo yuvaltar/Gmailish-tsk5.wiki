@@ -107,3 +107,8 @@ To get Gmailish up and running on your development environment:
    - For physical devices, update the URL in code to your machine's IP (e.g., `http://192.168.1.x:3000`).
 
 4. **Testing Offline**: Disable Wi-Fi in the emulator to simulate offline mode and verify queuing/sync behaviors.
+
+
+- [User Guide – Step-by-Step Gmailish Instructions](#user-guide-step-by-step-gmailish-instructions)
+- [Setup Guide – Running Gmailish Locally or via Docker](#setup-guide-running-gmailish-locally-or-via-docker)
+
