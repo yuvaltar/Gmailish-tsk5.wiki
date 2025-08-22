@@ -31,6 +31,7 @@ To get Gmailish up and running on your development environment:
 3. **Android App Setup**:
    - Open the project in Android Studio.
    - Sync Gradle and build the app.
-   - Use an android emulator (any android emulator will work, however we recommend the "Medium Phone API 35" for the best experience) to run it – the backend is accessed via `http://10.0.2.2:3000` .
+   - Use an android phone/emulator (any android emulator will work, however we recommend the "Medium Phone API 35" for the best experience) to run it – the backend is accessed via `http://10.0.2.2:3000` .
+   - For physical devices, update the URL in code to your machine's IP (e.g., `http://192.168.1.x:3000`).
 
 4. **Testing Offline**: Disable Wi-Fi in the emulator to simulate offline mode and verify queuing/sync behaviors.
