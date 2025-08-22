@@ -5,6 +5,7 @@ Just copy this and insert the images as indicated!
 
 ---
 
+
 ## 1️⃣ Welcome Screen
 
 **Description:**  
@@ -12,8 +13,7 @@ Welcome to Gmailish! The very first screen is clean, inviting, and guides you to
 - Tap **"Get Started"** to register.
 - Tap **"Login"** if you already have an account.
 
-**Image:**  
-attached_image:4
+<img width="200" height="400" alt="2  welcom page" src="https://github.com/user-attachments/assets/95fd9b86-a971-4552-befb-dc94658f8cc6" />
 
 ---
 
@@ -25,8 +25,8 @@ Begin creating your account by entering your personal details.
 - Option to add a profile picture (helps personalize your experience).
 - Tap **"Continue"** to proceed with registration.
 
-**Image:**  
-attached_image:3
+<img width="200" height="400" alt="3  registration proccess" src="https://github.com/user-attachments/assets/ee882514-f6a0-4605-9e2a-faded7a30f77" />
+
 
 ---
 
@@ -39,8 +39,8 @@ Set your login credentials.
 - **Confirm Password**: Retype your password.
 - When done, tap **"Create Account"**.
 
-**Image:**  
-attached_image:1
+<img width="200" height="400" alt="4  username and password registration " src="https://github.com/user-attachments/assets/9b581dda-1231-45da-8b41-ca6c1410fd1b" />
+
 
 ---
 
@@ -52,8 +52,8 @@ Access your account by signing in.
 - Tap **"Sign In"**.
 - If you don’t have an account, there’s an option to sign up.
 
-**Image:**  
-attached_image:2
+<img width="200" height="400" alt="1  sign up page" src="https://github.com/user-attachments/assets/a49f5c6a-2378-44a9-8e73-8786245e86af" />
+
 
 ---
 
@@ -66,8 +66,8 @@ After signing in, you land on your inbox.
 - Use search to find emails quickly.
 - Intuitive navigation and instant updates.
 
-**Image:**  
-*(Insert your inbox screenshot here, if needed)*
+<img width="200" height="425" alt="5  inbox page" src="https://github.com/user-attachments/assets/12d7c8c3-87fa-4018-99f1-61f0bbb54c8c" />
+
 
 ---
 
@@ -77,10 +77,8 @@ After signing in, you land on your inbox.
 Tap any email to view its details.  
 - Shows sender/recipient, subject, date/time, and full message content.
 - Action buttons: Reply, Forward, Star, Move to label, Delete, Archive.
-- Easily navigate between emails without leaving the page.
 
-**Image:**  
-*(Insert mail view screenshot here)*
+<img width="200" height="425" alt="6  mail view page" src="https://github.com/user-attachments/assets/0f4f2b86-5f3d-4eee-bdfd-e0388429e9da" />
 
 ---
 
@@ -88,12 +86,11 @@ Tap any email to view its details.
 
 **Description:**  
 Manage your email labels for better organization.  
-- Create new labels, edit, assign emails, or delete labels.
+- Create new label or assign emails.
 - Special system labels (Starred, Drafts, Sent, Spam) shown clearly.
 - Multi-select for efficient bulk actions.
 
-**Image:**  
-*(Insert label management screenshot here)*
+<img width="200" height="425" alt="7  labels" src="https://github.com/user-attachments/assets/4d3b3653-75f7-4061-955b-48a529b7710b" />
 
 ---
 
@@ -105,8 +102,8 @@ Gmailish supports light/dark themes for comfort.
 - Enjoy a visually soothing interface that's easy on your eyes.
 - All screens and lists adapt instantly to the selected mode.
 
-**Image:**  
-*(Insert screenshot showing the app in night/dark mode)*
+<img width="200" height="425" alt="8  night mode" src="https://github.com/user-attachments/assets/9d89e5b5-a063-4e29-94db-29b81859f794" />
+
 
 ---
 
@@ -115,12 +112,11 @@ Gmailish supports light/dark themes for comfort.
 **Description:**  
 Draft and send new emails with ease.  
 - **To/From/Subject/Body** fields with rich text support.
-- Attach files or images if enabled.
 - Save drafts automatically, even offline.
 - Emails composed offline are queued and sent when internet is restored.
 
-**Image:**  
-*(Insert email composition screen here)*
+<img width="200" height="425" alt="9  composing mail page" src="https://github.com/user-attachments/assets/07196dd2-3337-4887-8484-9cd4455ca4e7" />
+
 
 ---
 
